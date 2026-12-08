@@ -1,0 +1,13 @@
+{
+  "name": "RCBridge",
+  "version": "0.1.1",
+  "sha256": "645ea9dbdb4df9d4812694ddafe700dd56e5e35fdb26c5cc513563b41bf9cfc4",
+  "bytes": 45321,
+  "files": 6,
+  "released": "2026-12-04",
+  "notes": [
+    "Номер версії на екрані збігається з релізом",
+    "Збірка сама пише version.txt"
+  ],
+  "requires": []
+}
