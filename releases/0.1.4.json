@@ -1,0 +1,14 @@
+{
+  "name": "RCBridge",
+  "version": "0.1.4",
+  "sha256": "79acd0852aaf749ea44deec4acf63754d7c0e1e3968c1b5701e7508e9825feaf",
+  "bytes": 46854,
+  "files": 6,
+  "released": "2026-12-09",
+  "notes": [
+    "Listed in My Vehicle > Apps (apps_list in nbtapp.ini)"
+  ],
+  "requires": [
+    "apps-menu"
+  ]
+}
