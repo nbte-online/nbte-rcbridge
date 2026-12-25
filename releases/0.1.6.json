@@ -1,0 +1,15 @@
+{
+  "name": "RCBridge",
+  "version": "0.1.6",
+  "sha256": "68df692e71b8a82aa5f4148f218fb4e6a1c8b1003358dc2b0022a3bff4f1b896",
+  "bytes": 47858,
+  "files": 6,
+  "released": "2026-12-23",
+  "notes": [
+    "Description for the catalog comes with the app"
+  ],
+  "requires": [
+    "apps-menu"
+  ],
+  "commit": "f4bb7d1e583457bc7ce121856de95331c18b4309"
+}

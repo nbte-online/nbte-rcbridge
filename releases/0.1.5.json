@@ -1,0 +1,14 @@
+{
+  "name": "RCBridge",
+  "version": "0.1.5",
+  "sha256": "22c46ac68d22b39a753790bd51e798c37dc18211849ed6f0f95cebfaf549ba1c",
+  "bytes": 46869,
+  "files": 6,
+  "released": "2026-12-16",
+  "notes": [
+    "Shown to admins only for now"
+  ],
+  "requires": [
+    "apps-menu"
+  ]
+}
